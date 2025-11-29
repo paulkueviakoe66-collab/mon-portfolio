@@ -1,0 +1,645 @@
+*{
+
+margin:0;
+}
+
+body{
+   background-color:azure;
+
+}
+
+header{
+
+display: flex;
+
+background-color:midnightblue;
+
+justify-content:space-between;
+
+color:azure;
+
+align-items: center;
+
+padding: 20px 50px;
+  
+
+ul{
+
+display:flex;
+
+gap: 40px;
+
+list-style: none;
+
+font-size: 20px;
+
+font-weight: bold;
+ 
+}
+
+}
+
+button{
+
+background-color:azure;
+
+color:black;
+
+padding: 8px;
+
+border-radius:10px ;
+
+border:azure;
+
+font-size: 20px;
+
+font-weight: bold;
+
+gap: 10px;
+
+}
+
+a{
+
+text-decoration: none;
+
+color:black;
+
+}
+
+nav{
+
+align-items: center;
+
+display:flex;
+
+gap: 40px;
+  
+list-style: none;
+
+}
+
+.boss{
+
+display:flex;
+
+align-items: center; 
+
+padding: 0px 120px;
+
+justify-content: center;
+
+gap: 40px;
+
+margin:0px;
+margin-bottom:30px ;
+color: black;
+
+}
+
+img{
+
+width: 500px;
+
+padding: 30px;
+
+align-items: center;
+
+justify-content: center;
+
+gap: 50px;
+
+border-radius: 80px;
+
+margin-left: 10px;
+
+}
+
+#info{
+
+background-color:midnightblue;
+
+border-radius: 5px;
+color:black;
+
+
+}
+
+.projet{
+
+background-color:royalblue;
+
+color:black;
+
+justify-content:space-between;
+
+
+}
+
+.description,.image{
+
+flex:1 ;
+
+}
+
+.propos{
+     padding: 40px 50px;
+    
+    color:midnightblue;
+    margin: 0;
+    text-align: center;
+    margin-bottom:30px ;
+    background-color: royalblue;
+}
+
+.paragraphe{
+     color:azure;
+    font-size: 18px;
+    text-align: center;
+
+}
+
+.moi{
+    font-size: 40px;
+    color:azure;
+    text-align: center;
+
+}
+
+.A-propos{
+
+padding: 0 !important;
+
+margin: 0px;
+
+}
+.niveau{
+    margin-bottom:30px ;
+}
+
+.liste{
+
+display:flex;
+
+gap: 40px;
+
+list-style: none;
+
+font-size: 30px;
+
+font-weight: bold;
+
+color:midnightblue;
+
+text-align: center;
+
+align-items: center;
+
+justify-content:space-between;
+
+}
+
+.job{
+
+font-size: 40px;
+
+display: flex;
+
+justify-content: center;
+
+text-align: center;
+
+color:black;
+
+align-items: center;
+
+padding: 20px 50px;
+
+}
+
+.texte{
+
+display: flex; 
+
+justify-content: center;
+
+color:black;
+
+font-size: 18px;
+
+text-align: center;
+
+}
+
+.html ,.css, .js, .eco{
+
+list-style: none;
+
+font-size: 15px;
+
+text-align:center;
+
+align-items: center;
+    font-size: 15px;
+    text-align:center;
+    align-items: center;
+    width: 45%;
+    padding-bottom: 30px;
+    color:black;
+    
+}
+
+
+
+.lesjob{
+
+display: flex;
+
+justify-content:space-between;
+
+color:black;
+
+align-items: center;
+
+display: flex;
+    flex-wrap: wrap; 
+    justify-content: space-around; 
+    
+    align-items: flex-start; 
+    padding: 40px 50px; 
+    gap: 40px; 
+    
+
+}
+
+.lesimages1{
+
+width: 70px;
+
+}
+
+.lesimages2{
+
+width: 70px;
+
+}
+
+.lesimages3{
+
+width: 100px;
+
+}
+
+.lesimages4{
+
+width: 150px;
+
+}
+.lesimages4{
+    width: 100px;
+}
+
+.le1{
+
+justify-content: space-between;
+
+border:azure;
+
+}
+
+.le2{
+
+justify-content: space-between;
+
+}
+
+.le3{
+
+justify-content: space-between;
+
+}
+.niveau2{
+    padding: 40px 20px !important;
+    text-align: center;
+    margin: 0;
+  margin-bottom:30px ;
+  background-color: royalblue;
+}
+.job2{
+    font-size: 30px;
+    color:azure;
+}
+.texte2{
+font-size:18px;
+color:azure;
+word-spacing: normal;
+    letter-spacing: normal;
+}
+.app{
+font-size: 40px;
+color: black !important; 
+    text-decoration: none !important;
+display: flex;
+
+justify-content: center;
+
+text-align: center;
+
+color:black;
+
+align-items: center;
+
+padding: 20px 50px;
+display: flex;
+justify-content: space-around;
+gap: 30px;
+padding: 40px 20px;
+flex-wrap: wrap; 
+list-style: none;
+
+}
+.afro, .epa, .home, .vibe{
+list-style: none;
+
+font-size: 15px;
+
+text-align:center;
+
+align-items: center;
+list-style: none;
+    font-size: 15px;
+    text-align: center;
+    flex: 1; 
+    min-width: 200px; 
+    max-width: 250px; 
+    padding: 20px; 
+    background-color:azure; 
+    border-radius: 10px; 
+}
+
+.af{
+ width: 180px;
+    margin-bottom: 15px; 
+    object-fit: contain;
+}
+.ep{
+width: 180px;
+    margin-bottom: 15px; 
+    object-fit: contain;
+    color:black !important; 
+    text-decoration: none !important;
+}
+.ho{
+width: 180px;
+    margin-bottom: 0px; 
+    object-fit: contain;
+}
+.vi{
+width: 210px;
+    margin-bottom: 15px; 
+    object-fit: contain;
+}
+.niveau3{
+    padding:20px 20px;
+    text-align: center;
+    
+}
+.job3{
+text-align: center;
+font-size: 40px;
+    color:black;
+    margin-bottom: 40px;
+
+}
+.para{
+       
+  font-size: 18px;
+    text-align: center;
+    word-spacing: normal;
+    letter-spacing: normal;
+
+}
+.app2{
+list-style: none;
+    max-width: 900px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+    font-size: 20px;
+    row-gap: 10px;
+    column-gap: 50% ;
+}
+.app2 li{
+    background-color:azure;
+    padding: 15px 25px;
+    border-radius: 8px;
+    border-left: 4px solid midnightblue;
+    font-weight: bold;
+    color:midnightblue;
+
+}
+.contact {
+    padding:0px;
+    position: relative;
+    overflow: hidden;
+     margin-bottom:30px ;
+     background-color: royalblue;
+}
+.contact-container {
+    max-width: 1200px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    padding-top:1px;
+    margin: 0 auto;
+    gap: 60px;
+    
+}
+
+.contact-info{
+   
+    color:black;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between; 
+}
+
+.contact-info p {
+    font-size: 18px;
+    color:black;
+    margin-bottom: 40px;
+    line-height: 1.6;
+}
+
+.info{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    font-size: 18px;
+    color:black;
+}
+
+.liens {
+    display: flex;
+    gap: 20px;
+     justify-content: center; 
+    align-items: center; 
+    padding:0px;
+    background:royalblue; 
+}
+.forme{
+    max-width: 1000px; 
+    margin: auto;
+}
+.forme input,
+.forme textarea {
+    width: 90%;
+    padding: 15px;
+    margin-bottom: 20px;
+    border: 2px solid royalblue;
+    border-radius: 5px;
+    font-size: 16px;
+   
+}
+
+.forme input:focus,
+.forme textarea:focus {
+    outline: none;
+    border-color: royalblue;
+}
+
+.forme button {
+    background-color:azure; 
+    color: midnightblue;
+    padding: 15px 40px; 
+    border: none;
+    border-radius: 5px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s;
+     display: block; 
+    margin: 0 auto; 
+}
+
+.forme button:hover {
+    background-color: royalblue;
+}
+
+.logo{
+    border: 1px;
+    width: 40px;
+}
+.cont{
+    text-align: center;
+    align-items: center;
+    color: black;
+    font-size: 42px;
+    margin-bottom:30px ;
+   
+}
+.para{
+    color:black; }
+
+
+.app a {
+    text-decoration: none !important;
+    color: black !important;
+    background-color: transparent !important;
+}
+
+.app a:hover {
+    color: midnightblue !important;
+}
+
+.afro a, .epa a, .home a, .vibe a {
+    text-decoration: none !important;
+    color: black !important;
+    background-color: transparent !important;
+    display: block;
+}
+
+
+.afro a:visited, .epa a:visited, .home a:visited, .vibe a:visited {
+    color: black !important;
+    background-color: transparent !important;
+}
+/* Animation fade-in */
+.section {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+.section.fade-in {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Bouton retour en haut */
+.scroll-top:hover {
+    background-color: royalblue;
+    transform: scale(1.1);
+}
+/* Animations supplémentaires */
+@keyframes gradientWave {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0) translateX(0);
+    }
+    25% {
+        transform: translateY(-20px) translateX(10px);
+    }
+    50% {
+        transform: translateY(-40px) translateX(-10px);
+    }
+    75% {
+        transform: translateY(-20px) translateX(5px);
+    }
+}
+
+@keyframes rainbowText {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+@keyframes fadeInChar {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+@keyframes pulse {
+    0%, 100% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.05);
+    }
+}
+
+/* Effet glow sur hover */
+.app2 li:hover {
+    animation: glowPulse 1.5s infinite;
+}
+
+@keyframes glowPulse {
+    0%, 100% {
+        box-shadow: 0 0 5px rgba(65, 105, 225, 0.5);
+    }
+    50% {
+        box-shadow: 0 0 20px rgba(65, 105, 225, 0.8);
+    }
+}
